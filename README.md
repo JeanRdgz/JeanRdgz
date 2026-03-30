@@ -10,12 +10,12 @@
 - MySQL  
 
 ## 📂 Proyectos destacados
-- 🛒 Tienda Online de Teclados
-Aplicación web completa con sistema de gestión de productos y usuarios.
+- 🛒 Tienda Online de Teclados, 
+aplicación web completa con sistema de gestión de productos y usuarios.
 👉 Tecnologías: PHP, MySQL, JavaScript, Bootstrap
 
-- 📊 App de gestión de proyectos
-Desarrollada con Laravel y Vue.js durante prácticas profesionales.
+- 📊 App de gestión de proyectos,
+desarrollada con Laravel y Vue.js durante prácticas profesionales.
 
 ## 📫 Contacto
 - LinkedIn: https://www.linkedin.com/in/jean-rodriguez-perez
