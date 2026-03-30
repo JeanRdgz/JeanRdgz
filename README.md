@@ -1,4 +1,20 @@
-## Hi there 👋
+# 👋 Hola, soy Jean
+
+💻 Desarrollador Web Junior  
+📍 Oviedo, Asturias  
+
+## 🚀 Tecnologías
+- HTML, CSS, JavaScript  
+- PHP / Laravel  
+- Vue.js  
+- MySQL  
+
+## 📂 Proyectos destacados
+- 🛒 Tienda Online de Teclados  
+- 📊 App de gestión de proyectos  
+
+## 📫 Contacto
+- LinkedIn: https://www.linkedin.com/in/jean-rodriguez-perez
 
 <!--
 **JeanRdgz/JeanRdgz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
